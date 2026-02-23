@@ -1,0 +1,90 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Subalakshmi | Portfolio</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <!--Header-->
+    <header>
+    <h1>Hi, I'm Subalakshmi</h1>
+    <p>Python Full Stack Developer(Fresher)</p>
+    </header>
+    <!--NAVBAR-->
+    <nav class="top-navbar">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+        </nav>
+    
+  
+    <!--About-->
+    <section id="about">
+        <div class="section-title">About Me</div>
+        <p> I am a passionate Python Full Stack Developer with strong interest in building web applications using 
+            Python, Django, and front-end technologies like HTML, CSS, JavaScript.  I love learning new technologies
+            and building real-world projects.  I am Actively seeking an entry-level developer role where I can grow
+            and contribute to a team.
+        </p>
+    </section>
+
+    <!--Skills-->
+    <section id="skills">
+        <div class="section-title">Skills</div>
+        <div class="skills">
+            <ul>
+        <li>Python</li>
+        <li>Django</li>
+        <li>Flask</li>
+        <li>HTML, CSS, JavaScript</li>
+        <li>MySQL</li>
+        <li>GitHub</li>
+    </ul>
+     </div>
+    </section>
+
+    <!--projects-->
+    <section id="projects">
+        <div class="section-title">Projects</div>
+    <ul>
+        <li><strong>KFC Billing Software</strong> – Python & Flask
+        <br>
+        <a 
+        href="https://github.com/Subalakshmi2005/KFC--Billing-Software-Project.git" target="_blank">GitHub Link</a></li>
+
+        <li><strong>Modern Calculator</strong> – Python & Django
+        <br>
+        <a 
+        href="https://github.com/Subalakshmi2005/Modern-Calculator-Project.git" target="_blank">GitHub Link</a></li>
+    </ul>
+    </section>
+
+    <!--Resume-->
+    <section id="resume">
+        <div class="section-title">Resume</div>
+        <p>You can download my resume below:</p>
+        <a href="{% static 'resume/subalakshmi p(new).pdf' %}" download>
+    Download Resume
+</a>
+    </section>
+
+    <!--Contact-->
+    <section id="contact">
+        <div class="section-title">Contact</div>
+    <ul>
+        <li>Email: subalakshmi95666@gmail.com</li>
+        <li>Phone: +91-8667676753</li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/subalakshmi-subalakshmi-26b956298" target="_blank">View Profile</a></li>
+    </ul>
+    </section>
+
+    <!--Footer-->
+    <footer>
+        <p>&copy; 2025 Subalakshmi | All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
+

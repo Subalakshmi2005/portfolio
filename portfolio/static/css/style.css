@@ -1,0 +1,239 @@
+/* MAIN CONTAINER */
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* BODY */
+body {
+    background-color: #f5f0fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #7b1fa2, #9c27b0);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 22px;
+}
+
+/* NAVBAR */
+.top-navbar {
+    position: sticky;
+    top: 0;
+    background: white;
+    text-align: center;
+    padding: 15px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+
+.top-navbar a {
+    margin: 0 18px;
+    text-decoration: none;
+    color: #7b1fa2;
+    font-size: 18px;
+    font-weight: bold;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+/* NAVBAR HOVER EFFECT */
+.top-navbar a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #9c27b0;
+    left: 0;
+    bottom: -6px;
+    transition: width 0.3s ease;
+}
+
+.top-navbar a:hover::after {
+    width: 100%;
+}
+
+/* SECTION */
+section {
+    padding: 50px 80px;
+    animation: fadeUp 0.8s ease-in;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+section > * {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* SECTION TITLE */
+.section-title {
+    font-size: 32px;
+    color: #7b1fa2;
+    margin-bottom: 20px;
+    text-align: center; 
+}
+
+/* ABOUT */
+#about p {
+    font-size: 18px;
+    max-width: 900px;
+}
+
+/* SKILLS */
+.skills ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+}
+
+.skills li {
+    background: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 17px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.skills ul {
+    justify-content: center;
+}
+/* PROJECTS */
+#projects ul {
+    list-style: none;
+    max-width: 900px;
+    margin: auto;
+}
+
+#projects li {
+    background: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    font-size: 17px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#projects a {
+    color: #7b1fa2;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* CARD HOVER */
+.skills li:hover,
+#projects li:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(123, 31, 162, 0.25);
+}
+
+/* RESUME */
+#resume a {
+    display: inline-block;
+    background: #7b1fa2;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 17px;
+    margin-top: 15px;
+    transition: background 0.3s ease;
+}
+
+#resume a:hover {
+    background: #9c27b0;
+}
+#about p,
+#contact ul,
+#resume p {
+    max-width: 900px;
+    margin: auto;
+}
+
+/* CONTACT */
+#contact ul {
+    list-style: none;
+    font-size: 18px;
+    padding: 0;
+}
+
+#contact li {
+    margin: 8px 0;
+    font-size: 18px;
+}
+
+#contact a {
+    color: #7b1fa2;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    background: #7b1fa2;
+    color: white;
+    padding: 15px;
+    font-size: 15px;
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    header p {
+        font-size: 18px;
+    }
+
+    section {
+        padding: 40px 25px;
+    }
+
+    .section-title {
+        font-size: 26px;
+    }
+
+    .top-navbar a {
+        margin: 0 10px;
+        font-size: 16px;
+    }
+}
